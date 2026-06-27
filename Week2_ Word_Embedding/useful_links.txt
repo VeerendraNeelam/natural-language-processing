@@ -1,0 +1,13 @@
+https://nlp.stanford.edu/projects/glove/
+https://radimrehurek.com/gensim/auto_examples/index.html#core-tutorials
+http://mccormickml.com/2017/01/11/word2vec-tutorial-part-2-negative-sampling/
+http://mccormickml.com/2016/04/19/word2vec-tutorial-the-skip-gram-model/
+
+
+https://towardsdatascience.com/introduction-to-natural-language-processing-for-text-df845750fb63
+https://algorithmia.com/blog/introduction-natural-language-processing-nlp
+https://cl.lingfil.uu.se/~nivre/docs/statnlp.pdf
+https://machinelearningmastery.com/what-are-word-embeddings/
+https://towardsdatascience.com/why-do-we-use-embeddings-in-nlp-2f20e1b632d2
+https://medium.com/@gunjanagicha/word-embeddings-ee718cd2b8b5
+

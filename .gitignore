@@ -1,0 +1,66 @@
+﻿# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+.env
+.venv/
+venv/
+env/
+
+# Large binary / dataset files
+*.zip
+*.7z
+*.tgz
+*.tar.gz
+*.gz
+*.rar
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.npy
+*.npz
+*.bin
+*.pb
+
+# GloVe / word embeddings
+glove.6B/
+glove.6B*.txt
+glove.6B*.zip
+word2vec*.txt
+DataSet*.txt
+
+# Large CSV / raw datasets
+blogtext.csv
+complaints.csv
+IHMStefanini*.csv
+foo.csv
+Reviews.csv
+train.csv
+validation.csv
+
+# HTML notebook exports
+*.html
+
+# macOS artifacts
+.DS_Store
+__MACOSX/
+
+# Model weights
+imdb_model.h5
+vgg_face_weights.h5
+signet*.h5
+model-*.h5
+model.h5
+model.bin
+model.json
+
+# IDE
+.vscode/
+.idea/
